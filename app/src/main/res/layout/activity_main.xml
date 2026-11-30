@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/background"
+    >
+
+
+    <TextView
+        android:id="@+id/cityNameText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/city"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+    <TextView
+        android:id="@+id/temperatureText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/_25"
+        android:textColor="#FFBF00"
+        android:textSize="60sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/cityNameText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+    <ImageView
+        android:id="@+id/humidityIcon"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/humidity4"
+        android:contentDescription="@string/weather_icon"
+        app:layout_constraintStart_toStartOf="@id/humidityText"
+        app:layout_constraintEnd_toEndOf="@+id/humidityText"
+        app:layout_constraintBottom_toTopOf="@+id/humidityText"
+
+
+        />
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="-35dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="-35dp"
+        android:background="@drawable/background2"
+        app:layout_constraintBottom_toBottomOf="@+id/humidityText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/humidityText"
+        app:layout_constraintVertical_bias="1.0" />
+    <TextView
+        android:id="@+id/humidityText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/_60"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/temperatureText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/temperatureText"
+        android:layout_marginTop="50dp"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/Humidity"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/humidityText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/temperatureText"
+
+
+
+
+        />
+    <ImageView
+        android:id="@+id/windIcon"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/wind"
+        android:scrollbarSize="25dp"
+        android:contentDescription="@string/weather_icon"
+        app:layout_constraintStart_toStartOf="@id/windText"
+        app:layout_constraintEnd_toEndOf="@+id/windText"
+        app:layout_constraintBottom_toTopOf="@+id/windText"
+        />
+    <TextView
+        android:id="@+id/windText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/_10_km_h"
+        app:layout_constraintHorizontal_bias="1.0"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/humidityText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/temperatureText"
+        android:layout_marginEnd="60dp"
+        android:layout_marginTop="50dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/urbanist"
+        android:text="@string/wind"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/windText"
+        app:layout_constraintEnd_toEndOf="@id/windText"
+        android:layout_marginEnd="10dp"
+
+
+
+        />
+
+<ImageView
+    android:id="@+id/weatherIcon"
+    android:layout_width="200dp"
+    android:layout_height="200dp"
+    app:layout_constraintVertical_bias="0.5"
+    android:src="@drawable/ic_01d2"
+    android:contentDescription="@string/weather_icon"
+    app:layout_constraintTop_toBottomOf="@+id/view"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="10dp"
+
+    />
+ <TextView
+      android:id="@+id/decriptionText"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:text="@string/sunny"
+     android:textSize="28sp"
+     android:fontFamily="@font/urbanist"
+     android:textColor="@color/white"
+     app:layout_constraintTop_toBottomOf="@+id/weatherIcon"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintEnd_toEndOf="parent"/>
+<EditText
+    android:id="@+id/cityNameInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:autofillHints="postalAddress"
+    android:inputType="text"
+    android:textSize="24sp"
+    android:fontFamily="@font/urbanist"
+    android:textColor="#BFBFBF"
+    app:layout_constraintTop_toBottomOf="@+id/decriptionText"
+    android:layout_marginTop="20dp"
+    android:padding="12dp"
+    android:hint="@string/enter_city_name"/>
+ <Button
+     android:id="@+id/fetchWeatherButton"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="@string/change_city"
+     android:textColor="#FFF"
+     android:fontFamily="@font/urbanist"
+     android:textSize="20sp"
+     android:backgroundTint="#2B3A67"
+     app:layout_constraintTop_toBottomOf="@+id/cityNameInput"
+     android:layout_marginStart="12dp"
+     android:layout_marginEnd="12dp"
+     />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

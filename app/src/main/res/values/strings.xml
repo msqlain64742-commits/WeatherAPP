@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="city">City</string>
+    <string name="_25">25°</string>
+    <string name="_60">60%</string>
+    <string name="humidity">Humidity</string>
+    <string name="_10_km_h">10 km/h</string>
+    <string name="Humidity">Humidity</string>
+    <string name="wind">wind</string>
+    <string name="sunny">Sunny</string>
+    <string name="enter_city_name">Enter City Name</string>
+    <string name="chang_city">Chang City</string>
+    <string name="change_city">Change City</string>
+    <string name="weather_icon">weather icon</string>
+</resources>
